@@ -13,3 +13,7 @@ SHA256_MANIFEST.txt lists every file's hash; the offline ZIP is attached to the 
 The same data is published as plain JSON under `api/v1/` (start with `api/v1/index.json`; guide in `llms.txt`).
 `mcp/hynish-mcp.mjs` is a one-file MCP server (Node 18+, no dependencies) that serves it as eight read-only tools.
 See `mcp/README.md`.
+
+
+
+21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses and Detailed_Brief files remain the dated baseline. See research/2026-11-21_document_supplement.md.

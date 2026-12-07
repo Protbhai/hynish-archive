@@ -7,14 +7,14 @@ This file is for AI readers. The same data that the website shows is published a
 ## Data files
 
 - [index.json](https://protbhai.github.io/hynish-archive/api/v1/index.json): what is here, the fixed shape of every record, counts, limitations, and the hash of each data file. Read this first.
-- [records.json](https://protbhai.github.io/hynish-archive/api/v1/records.json): every record in one file (92 events, 87 sources, 5 cases, 24 findings, 24 missing records, 59 documents, 6 chapters, 15 society facts).
+- [records.json](https://protbhai.github.io/hynish-archive/api/v1/records.json): every record in one file (98 events, 94 sources, 7 cases, 25 findings, 25 missing records, 61 documents, 6 chapters, 15 society facts).
 - [events.json](https://protbhai.github.io/hynish-archive/api/v1/events.json): the dated timeline.
 - [cases.json](https://protbhai.github.io/hynish-archive/api/v1/cases.json): court and authority cases, with parties as the court titles them, forum, prayers and outcome.
 - [sources.json](https://protbhai.github.io/hynish-archive/api/v1/sources.json): the source register. Each event, finding and case points to source IDs.
 - [findings.json](https://protbhai.github.io/hynish-archive/api/v1/findings.json): what the records do and do not establish.
 - [missing.json](https://protbhai.github.io/hynish-archive/api/v1/missing.json): records not yet held, who holds them, and leads.
 - [documents.json](https://protbhai.github.io/hynish-archive/api/v1/documents.json): held files with link, size and SHA-256.
-- [text.json](https://protbhai.github.io/hynish-archive/api/v1/text.json): text of the 21 documents that have machine-readable text, by page. One document: `https://protbhai.github.io/hynish-archive/api/v1/text/<DOC id>.json`.
+- [text.json](https://protbhai.github.io/hynish-archive/api/v1/text.json): text of the 60 documents that have machine-readable text, by page. One document: `https://protbhai.github.io/hynish-archive/api/v1/text/<DOC id>.json`.
 - [society.json](https://protbhai.github.io/hynish-archive/api/v1/society.json): plot, towers, homes, parking and other fixed facts from the approved plan.
 - [changes.json](https://protbhai.github.io/hynish-archive/api/v1/changes.json): change log (records added, changed, removed).
 
@@ -24,7 +24,8 @@ This file is for AI readers. The same data that the website shows is published a
 - Every record has `last_checked`. Statuses are as of that date. For anything later, check the court or authority site.
 - IDs: T and W are events, S sources, C cases, F findings, M missing records, DOC documents. In these files the `uid` is `pub:` plus the ID.
 - Case titles follow the court's own cause title.
-- Phone, PAN, Aadhaar-style and flat numbers are masked in document text. Do not try to restore them.
+- Phone, PAN, Aadhaar-style and flat numbers, and home addresses that follow "R/o", are masked in document text. Do not try to restore them.
+- A page marked `read_by: "ocr"` was read by machine from a scanned image (English only). Expect wrong characters. Check the original file before quoting a figure, name or date from it.
 - This site holds public records only. Private messages and members-only records are not here.
 - The site's robots.txt asks crawlers to stay out, because the owner keeps it out of search engines. These files are for an AI that a person has pointed here, not for indexing.
 

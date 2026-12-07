@@ -93,7 +93,7 @@ function indexUnits(S) {
     const t = S.texts.get(r.uid);
     if (t) for (const pg of t.pages) {
       const txt = pg.text || '';
-      for (let i = 0; i < txt.length; i += 1200) add(r, '', txt.slice(i, i + 1300), { where: 'document text', page: pg.page });
+      for (let i = 0; i < txt.length; i += 1200) add(r, '', txt.slice(i, i + 1300), { where: pg.read_by === 'ocr' ? 'document text, read by OCR' : 'document text', page: pg.page });
     }
   }
   const df = new Map(); let total = 0;
@@ -250,17 +250,17 @@ async function getDocument(a) {
   const out = { ...brief(S, r), file: r.file, sha256: r.sha256, pages: r.fields.pages, bytes: r.fields.bytes, review: r.fields.review, text_status: r.fields.text_status, sources_detail: srcDetail(S, r) };
   if (!t) return { ...out, text: null, note: 'No text is held for this file. ' + (r.file_url ? 'Open the link to read the original.' : 'The original is in the private edition on the owner\'s computer.') };
   const max = Math.min(Math.max(a.max_chars || 12000, 500), 60000); const pages = [];
-  if (a.page) { const p = t.pages.find(x => x.page === a.page); if (!p) throw new Error(`Page ${a.page} not found; the text has pages 1 to ${t.pages.length}.`); pages.push({ page: p.page, text: p.text.slice(0, max), ...(p.text.length > max ? { cut: true } : {}) }); }
+  if (a.page) { const p = t.pages.find(x => x.page === a.page); if (!p) throw new Error(`Page ${a.page} not found; the text has pages 1 to ${t.pages.length}.`); pages.push({ page: p.page, text: p.text.slice(0, max), ...(p.read_by ? { read_by: p.read_by } : {}), ...(p.text.length > max ? { cut: true } : {}) }); }
   else {
     let used = 0; const from = Math.max(a.from_page || 1, 1);
     for (const p of t.pages) {
       if (p.page < from) continue;
       if (used && used + p.text.length > max) { out.next_page = p.page; break; }
-      pages.push({ page: p.page, text: p.text.slice(0, max), ...(p.text.length > max ? { cut: true } : {}) }); used += p.text.length;
+      pages.push({ page: p.page, text: p.text.slice(0, max), ...(p.read_by ? { read_by: p.read_by } : {}), ...(p.text.length > max ? { cut: true } : {}) }); used += p.text.length;
     }
   }
   return { ...out, text_pages_total: t.pages.length, extracted_with: t.extracted_with, text: pages,
-    note: 'Machine-extracted text. For exact wording, check the original file.' + (r.edition === 'public' ? ' Phone, PAN, Aadhaar-style and flat numbers are masked in this text.' : '') };
+    note: 'Machine-extracted text. For exact wording, check the original file.' + (pages.some(p => p.read_by === 'ocr') ? ' Pages marked read_by "ocr" were read by machine from a scanned image (English only): expect wrong characters, and never quote figures or names from them without checking the original.' : '') + (r.edition === 'public' ? ' Phone, PAN, Aadhaar-style and flat numbers are masked in this text.' : '') };
 }
 
 async function changesSince(a) {

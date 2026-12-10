@@ -7,7 +7,7 @@ This file is for AI readers. The same data that the website shows is published a
 ## Data files
 
 - [index.json](https://protbhai.github.io/hynish-archive/api/v1/index.json): what is here, the fixed shape of every record, counts, limitations, and the hash of each data file. Read this first.
-- [records.json](https://protbhai.github.io/hynish-archive/api/v1/records.json): every record in one file (98 events, 94 sources, 7 cases, 26 findings, 25 missing records, 61 documents, 6 chapters, 15 society facts).
+- [records.json](https://protbhai.github.io/hynish-archive/api/v1/records.json): every record in one file (98 events, 95 sources, 7 cases, 26 findings, 25 missing records, 61 documents, 6 chapters, 15 society facts).
 - [events.json](https://protbhai.github.io/hynish-archive/api/v1/events.json): the dated timeline.
 - [cases.json](https://protbhai.github.io/hynish-archive/api/v1/cases.json): court and authority cases, with parties as the court titles them, forum, prayers and outcome.
 - [sources.json](https://protbhai.github.io/hynish-archive/api/v1/sources.json): the source register. Each event, finding and case points to source IDs.

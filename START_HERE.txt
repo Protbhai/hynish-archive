@@ -5,7 +5,7 @@ The Panchsheel Hynish story from public records, to 4 November 2026
 2. Double-click index.html. It works without internet (live maps need a connection).
 3. "The story" tells the history in six chapters. "Structure & 3D" shows the twelve towers in a model you can rotate.
 4. Timeline, Case tracker, Document library, Findings, Not yet public and Source register let you check every statement.
-5. Detailed_Brief.html is the printable full text; Detailed_Brief.txt is plain text; Detailed_Brief.pdf is the 45-page portable copy.
+5. Detailed_Brief.html is the printable full text; Detailed_Brief.txt is plain text; Detailed_Brief.pdf is the 50-page portable copy.
 6. records/ holds public official records (land, approvals, plans, completion certificate, AOA public notices, laws). documents/ holds court orders and case-status captures.
 7. research/ holds the timeline, sources, towers, document register, duplicate report and integrity check as CSV/JSON/TXT.
 
@@ -14,4 +14,4 @@ Sources disagree in places; both versions are shown. This is a dated archive, no
 
 
 
-21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses and Detailed_Brief files remain the dated baseline. See research/2026-11-21_document_supplement.md.
+21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses remain the dated baseline; the Detailed_Brief files were regenerated from this archive on 10 December 2026. See research/2026-11-21_document_supplement.md.

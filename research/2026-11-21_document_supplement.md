@@ -14,4 +14,6 @@ The owner requested publication of two supplied scans. They are explicitly attri
 
 PDF pages were visually reviewed. Selected, page-linked reading notes are available under api/v1/text/DOC060.json and DOC061.json; these are summaries, not full or verbatim OCR transcripts. Timeline, source and document CSV mirrors and API files are updated. Pre-existing frontend-only records are synchronized into the API without overwriting existing records. Historical case statuses are not refreshed. The detailed brief and downloadable release remain their earlier versions.
 
+10 December 2026: the detailed brief (Detailed_Brief.html, .txt and .pdf) was regenerated from this archive and now includes this supplement; the downloadable release is unchanged.
+
 The claimed tariff comparisons, vendor closure, replacement counts, survey conduct, compliance, consent requirement and legal conclusions need their underlying records. The 51% position has not been independently checked against the applicable orders. A blank annexure case number is not proof of institution or a stay.

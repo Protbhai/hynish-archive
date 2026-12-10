@@ -7,7 +7,7 @@ This file is for AI readers. The same data that the website shows is published a
 ## Data files
 
 - [index.json](https://protbhai.github.io/hynish-archive/api/v1/index.json): what is here, the fixed shape of every record, counts, limitations, and the hash of each data file. Read this first.
-- [records.json](https://protbhai.github.io/hynish-archive/api/v1/records.json): every record in one file (98 events, 94 sources, 7 cases, 25 findings, 25 missing records, 61 documents, 6 chapters, 15 society facts).
+- [records.json](https://protbhai.github.io/hynish-archive/api/v1/records.json): every record in one file (98 events, 94 sources, 7 cases, 26 findings, 25 missing records, 61 documents, 6 chapters, 15 society facts).
 - [events.json](https://protbhai.github.io/hynish-archive/api/v1/events.json): the dated timeline.
 - [cases.json](https://protbhai.github.io/hynish-archive/api/v1/cases.json): court and authority cases, with parties as the court titles them, forum, prayers and outcome.
 - [sources.json](https://protbhai.github.io/hynish-archive/api/v1/sources.json): the source register. Each event, finding and case points to source IDs.
@@ -41,4 +41,4 @@ This file is for AI readers. The same data that the website shows is published a
 
 
 
-21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses and Detailed_Brief files remain the dated baseline. See research/2026-11-21_document_supplement.md.
+21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses remain the dated baseline; the Detailed_Brief files were regenerated from this archive on 10 December 2026. See research/2026-11-21_document_supplement.md.

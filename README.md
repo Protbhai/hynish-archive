@@ -16,4 +16,4 @@ See `mcp/README.md`.
 
 
 
-21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses and Detailed_Brief files remain the dated baseline. See research/2026-11-21_document_supplement.md.
+21 November 2026 supplement: two owner-authorized user-supplied scans were added as DOC060-DOC061, S118-S119 and attributed timeline entries T84-T86. The association reply is dated 1 October; the petition excerpts have no verified filing date or case number. Neither is a court ruling. Contact/sidebar, petitioner identity and address details are removed from the first public derivative. Earlier case statuses remain the dated baseline; the Detailed_Brief files were regenerated from this archive on 10 December 2026. See research/2026-11-21_document_supplement.md.
